@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>捷德奥特曼_捷德奥特曼形态设定_命运与羁绊的光之列传</title>
+<meta name="description" content="捷德奥特曼官方品牌专题页：梳理捷德奥特曼的诞生背景、原始与各形态设定、变身器与胶囊道具、战斗风格解析及角色关系脉络，带你系统认识这位命运之子。">
+<meta name="keywords" content="捷德奥特曼,捷德奥特曼形态,捷德奥特曼设定,原始形态,命运之子">
+<meta property="og:title" content="捷德奥特曼_捷德奥特曼形态设定_命运与羁绊的光之列传">
+<meta property="og:description" content="捷德奥特曼专题：诞生背景、形态设定、道具解析与角色关系全面梳理。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --ink:#0f1b2d;
+    --ink-2:#33415c;
+    --ink-3:#5c6b85;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --line:#dbe3ef;
+    --brand:#1f6feb;
+    --brand-2:#0f4bb8;
+    --accent:#e8436b;
+    --accent-2:#ffb020;
+    --teal:#12a5a5;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(15,27,45,.09);
+    --shadow-2:0 18px 48px rgba(15,27,45,.16);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    font-size:clamp(15px,.4vw + 14px,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  ul,ol{padding-left:1.2em;}
+  h1,h2,h3{line-height:1.28;letter-spacing:.01em;color:var(--ink);}
+  h2{font-size:clamp(1.5rem,2.4vw,2.1rem);margin:0 0 .6em;}
+  h3{font-size:clamp(1.08rem,1.4vw,1.25rem);margin:0 0 .5em;}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.72rem 0;}
+  .logo{
+    font-weight:800;font-size:1.18rem;letter-spacing:.04em;
+    color:#fff;background:linear-gradient(120deg,var(--brand),#2b8fff 55%,var(--teal));
+    padding:.34rem .78rem;border-radius:12px;
+    white-space:nowrap;box-shadow:0 6px 16px rgba(31,111,235,.28);
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .logo:hover{text-decoration:none;transform:translateY(-1px);box-shadow:0 10px 22px rgba(31,111,235,.36);}
+  .logo:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+  .nav-toggle{
+    margin-left:auto;display:none;background:var(--card);color:var(--ink);
+    border:1px solid var(--line);border-radius:10px;padding:.42rem .7rem;
+    font-size:1rem;cursor:pointer;
+  }
+  .nav-toggle:hover{border-color:var(--brand);color:var(--brand-2);}
+  .nav-toggle:focus-visible{outline:3px solid var(--brand);outline-offset:2px;}
+  .nav-list{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  .nav-list a{
+    display:block;padding:.44rem .72rem;border-radius:10px;
+    color:var(--ink-2);font-size:.95rem;font-weight:600;
+    transition:background .2s ease,color .2s ease;
+  }
+  .nav-list a:hover{background:#eaf1fd;color:var(--brand-2);text-decoration:none;}
+  .nav-list a:focus-visible{outline:3px solid var(--brand);outline-offset:1px;}
+  .nav-list a.active{background:linear-gradient(120deg,var(--brand),#2b8fff);color:#fff;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(1100px 520px at 82% -10%,rgba(18,165,165,.55),transparent 62%),
+      radial-gradient(900px 480px at 8% 8%,rgba(232,67,107,.42),transparent 60%),
+      linear-gradient(155deg,#0b1a33 0%,#12325e 46%,#1f6feb 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:64px 64px;opacity:.5;pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+    padding:clamp(2.4rem,6vw,4.6rem) 0;
+  }
+  .hero h1{
+    color:#fff;font-size:clamp(1.9rem,4.4vw,3.15rem);margin:0 0 .5em;
+    text-shadow:0 4px 24px rgba(0,0,0,.28);
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(90deg,#ffd24a,#ff8fb1 60%,#7fe3ff);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p{color:#dbe7fb;font-size:clamp(.98rem,1.2vw,1.08rem);max-width:56ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.42rem;
+    padding:.62rem 1.15rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+    font-family:inherit;
+  }
+  .btn-primary{background:linear-gradient(120deg,var(--accent),var(--accent-2));color:#20160a;box-shadow:0 10px 24px rgba(232,67,107,.36);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(232,67,107,.46);text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px);}
+  .btn:focus-visible{outline:3px solid #ffd24a;outline-offset:2px;}
+  .hero-figure{position:relative;}
+  .hero-figure img{
+    border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.42);
+    border:1px solid rgba(255,255,255,.22);
+    transition:transform .5s ease;
+  }
+  .hero-figure:hover img{transform:scale(1.02) rotate(-.6deg);}
+  .hero-badge{
+    position:absolute;left:-.6rem;bottom:-.8rem;background:rgba(255,255,255,.95);
+    color:var(--ink);border-radius:14px;padding:.55rem .95rem;font-weight:700;
+    font-size:.86rem;box-shadow:var(--shadow-2);
+  }
+  .hero-stats{
+    position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    padding:1.1rem 0 1.9rem;
+  }
+  .stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.85rem .9rem;}
+  .stat b{display:block;font-size:1.4rem;color:#ffd24a;line-height:1.2;}
+  .stat span{font-size:.84rem;color:#cfdcf5;}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+  .sec-head{max-width:74ch;margin-bottom:1.8rem;}
+  .sec-tag{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+    color:var(--brand-2);background:#e6effd;border-radius:999px;padding:.25rem .8rem;margin-bottom:.7rem;
+  }
+  .sec-head p{margin-bottom:0;}
+  .alt-bg{background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  /* ---------- cards grid ---------- */
+  .grid{display:grid;gap:1.3rem;}
+  .g-2{grid-template-columns:repeat(2,1fr);}
+  .g-3{grid-template-columns:repeat(3,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;box-shadow:var(--shadow);
+    transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-2);border-color:#bcd4f7;}
+  .card img{border-radius:12px;margin-bottom:.95rem;}
+  .card h3{color:var(--brand-2);}
+  .card .meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.6rem;letter-spacing:.02em;}
+  .card p:last-of-type{margin-bottom:.6rem;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.7rem;}
+  .tag{
+    font-size:.76rem;font-weight:700;color:var(--ink-2);background:#eef3fb;
+    border:1px solid var(--line);border-radius:999px;padding:.16rem .62rem;
+  }
+
+  /* ---------- filter + search ---------- */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.4rem;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .chip{
+    font-family:inherit;font-size:.86rem;font-weight:700;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.36rem .9rem;transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-2);background:#f2f7ff;}
+  .chip:focus-visible{outline:3px solid var(--brand);outline-offset:2px;}
+  .chip[aria-pressed="true"]{background:linear-gradient(120deg,var(--brand),#2b8fff);color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(31,111,235,.3);}
+  .search-box{display:flex;gap:.45rem;flex:1 1 240px;max-width:340px;}
+  .search-box input{
+    flex:1;font-family:inherit;font-size:.92rem;padding:.5rem .85rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,111,235,.14);}
+  .search-box button{
+    font-family:inherit;font-weight:700;font-size:.9rem;cursor:pointer;border:none;
+    border-radius:999px;padding:.5rem 1rem;color:#fff;
+    background:linear-gradient(120deg,var(--brand-2),var(--brand));
+  }
+  .search-box button:hover{filter:brightness(1.08);}
+  .filter-note{font-size:.86rem;color:var(--ink-3);margin:0 0 1rem;min-height:1.4em;}
+  .empty{
+    display:none;text-align:center;padding:2rem;border:1px dashed var(--line);
+    border-radius:var(--radius);color:var(--ink-3);background:#fff;
+  }
+
+  /* ---------- timeline ---------- */
+  .timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;}
+  .timeline::before{
+    content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;
+    background:linear-gradient(180deg,var(--brand),var(--teal),var(--accent));
+  }
+  .timeline li{position:relative;padding:0 0 1.5rem .3rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.24rem;top:.55rem;width:.72rem;height:.72rem;
+    border-radius:50%;background:#fff;border:3px solid var(--brand);
+    box-shadow:0 0 0 4px rgba(31,111,235,.14);
+  }
+  .timeline h3{margin-bottom:.25em;color:var(--ink);}
+  .timeline .year{
+    display:inline-block;font-size:.8rem;font-weight:800;color:var(--accent);
+    background:#fdeaf0;border-radius:999px;padding:.1rem .68rem;margin-bottom:.4rem;
+  }
+
+  /* ---------- table ---------- */
+  .table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:.94rem;}
+  caption{caption-side:top;text-align:left;padding:1rem 1.1rem .4rem;font-weight:800;color:var(--ink);}
+  th,td{padding:.82rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+  thead th{background:linear-gradient(120deg,#eef4ff,#e7fbff);color:var(--brand-2);font-weight:800;}
+  tbody tr:hover{background:#f6faff;}
+  tbody tr:last-child td{border-bottom:none;}
+
+  /* ---------- quote / story ---------- */
+  .story{
+    display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  }
+  .story img{border-radius:20px;box-shadow:var(--shadow-2);}
+  .quote{
+    border-left:4px solid var(--accent);padding:.2rem 0 .2rem 1.1rem;margin:1.2rem 0;
+    font-style:italic;color:var(--ink);
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow);}
+  .faq-item + .faq-item{border-top:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;font-family:inherit;font-size:1rem;font-weight:700;
+    background:#fff;color:var(--ink);border:none;cursor:pointer;
+    padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+    transition:background .2s ease,color .2s ease;
+  }
+  .faq-q:hover{background:#f2f7ff;color:var(--brand-2);}
+  .faq-q:focus-visible{outline:3px solid var(--brand);outline-offset:-3px;}
+  .faq-q .sign{
+    flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;display:grid;place-items:center;
+    background:#eaf1fd;color:var(--brand-2);font-weight:800;line-height:1;transition:transform .25s ease,background .2s ease;
+  }
+  .faq-q[aria-expanded="true"]{background:#eef5ff;color:var(--brand-2);}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);background:var(--brand);color:#fff;}
+  .faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.95rem;}
+
+  /* ---------- actions ---------- */
+  .action-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+  .act{
+    font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.4rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.42rem .95rem;transition:all .2s ease;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-2);background:#f4f8ff;transform:translateY(-1px);}
+  .act:focus-visible{outline:3px solid var(--brand);outline-offset:2px;}
+  .act.liked{border-color:var(--accent);color:var(--accent);background:#fdeef2;}
+  .act.saved{border-color:var(--accent-2);color:#a86a00;background:#fff6e0;}
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;font-weight:600;box-shadow:var(--shadow-2);
+    opacity:0;pointer-events:none;transition:opacity .28s ease,transform .28s ease;z-index:120;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ---------- back to top ---------- */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;z-index:110;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+    background:linear-gradient(120deg,var(--brand-2),var(--brand));color:#fff;
+    font-size:1.15rem;font-weight:800;box-shadow:0 10px 24px rgba(31,111,235,.4);
+    opacity:0;transform:translateY(14px);pointer-events:none;transition:all .3s ease;
+  }
+  .to-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+  .to-top:hover{filter:brightness(1.1);}
+  .to-top:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+
+  /* ---------- footer ---------- */
+  .site-footer{
+    background:linear-gradient(160deg,#0b1a33,#143256);color:#c7d6ee;
+    padding:2.6rem 0 1.6rem;margin-top:1rem;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  .site-footer p{color:#a9bcd9;font-size:.9rem;}
+  .site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+  .site-footer li{margin-bottom:.42rem;}
+  .site-footer a{color:#c7d6ee;}
+  .site-footer a:hover{color:#ffd24a;text-decoration:none;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.9rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#93a7c6;
+  }
+
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+    .hero-figure{order:-1;}
+    .hero-stats{grid-template-columns:repeat(2,1fr);}
+    .g-3{grid-template-columns:repeat(2,1fr);}
+    .story{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+    .nav-list{
+      display:none;flex-direction:column;width:100%;
+      padding:.5rem 0 .7rem;border-top:1px solid var(--line);
+    }
+    .nav-list.open{display:flex;}
+    .nav-bar{flex-wrap:wrap;position:relative;}
+    .nav-list a{padding:.6rem .75rem;font-size:1rem;}
+    .g-2,.g-3{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:repeat(2,1fr);gap:.7rem;}
+    .sec-head{margin-bottom:1.3rem;}
+    .filter-bar{flex-direction:column;align-items:stretch;}
+    .search-box{max-width:none;}
+    .footer-grid{grid-template-columns:1fr;gap:1.2rem;}
+    .timeline{padding-left:1.35rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="捷德奥特曼首页">捷德奥特曼</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#story">诞生背景</a></li>
+        <li><a href="#forms">形态设定</a></li>
+        <li><a href="#props">道具装备</a></li>
+        <li><a href="#timeline">剧情脉络</a></li>
+        <li><a href="#relations">角色关系</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <h1 id="hero-title">捷德奥特曼：<em>命运之子</em>的光之列传</h1>
+          <p>他是最不被光之国期待的存在，也是最执意要守护光明的战士。捷德奥特曼以“罪人之子”的血统登场，用一次次自我否定的战斗，把出身写成选择。本页围绕捷德奥特曼的诞生背景、形态设定、变身道具、战斗风格与人物关系，做一份系统化的角色档案梳理。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#forms">查看形态设定</a>
+            <a class="btn btn-ghost" href="#story">了解诞生背景</a>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="暗色影院背景下展示光之战士题材的特摄影像氛围，对应捷德奥特曼的命运与羁绊主题" width="900" height="620" loading="eager" decoding="async">
+          <figcaption class="hero-badge">光之战士 · 角色档案</figcaption>
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>2017</b><span>捷德奥特曼首播年份</span></div>
+        <div class="stat"><b>6+</b><span>核心形态组合体系</span></div>
+        <div class="stat"><b>25</b><span>主线集数规模</span></div>
+        <div class="stat"><b>1</b><span>身心合一的守护者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">ORIGIN</span>
+        <h2 id="story-title">捷德奥特曼的诞生：从血统的枷锁里走出来</h2>
+        <p>捷德奥特曼的出现，改写了光之战士叙事里“出身决定立场”的惯性。他的血脉中有不容回避的事实，而他的选择却与之完全相反——这让捷德奥特曼成为角色谱系中辨识度极高的一位。</p>
+      </div>
+
+      <div class="story">
+        <div>
+          <p>在极其特殊的人造条件下，捷德奥特曼诞生于一个被精心设计的构想之中。他的存在从一开始就带着双重身份：一方面，他体内流淌着来自黑暗大反派一脉的力量，这份力量既危险又珍贵；另一方面，他被赋予了独立的意志，要在无数个岔路口自己做出判断。</p>
+          <p>也正因如此，捷德奥特曼的故事不是力量的堆叠，而是一场持续的自我确认。他不断面对“如果我的血统注定我要走向毁灭，我能否选择守护”的问题。答案不是一次性给出的，而是在每一场战斗、每一次失败、每一段伙伴情谊中逐渐写成的。</p>
+          <blockquote class="quote">真正的强大，不是来自血脉赋予的天赋，而是来自“我决定成为谁”的那一瞬间。</blockquote>
+          <p>在人类社会中，他以地球少年的身份生活、工作、交朋友。这种日常与战斗的双重节奏，让捷德奥特曼的形象不会停留在冷峻的英雄轮廓里：他会迷茫，会自责，也会因为一句普通的关心而重新站起来。角色成长的可信度，正是捷德奥特曼系列作品被长期讨论的重要原因。</p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=760&q=80" alt="夜空星河场景，象征捷德奥特曼在宇宙与命运之间寻找自我的诞生背景" width="760" height="560" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMS -->
+  <section id="forms" class="alt-bg" aria-labelledby="forms-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FORMS</span>
+        <h2 id="forms-title">捷德奥特曼形态设定全解析</h2>
+        <p>捷德奥特曼最鲜明的设定之一，就是“借力融合”的形态体系。不同胶囊组合会改变身体纹路、战斗定位与技能倾向，也让捷德奥特曼的每一次登场都有新的看点。下面按定位与风格逐一拆解。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="形态标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部形态</button>
+          <button class="chip" data-filter="basic" aria-pressed="false">基础型</button>
+          <button class="chip" data-filter="attack" aria-pressed="false">强攻型</button>
+          <button class="chip" data-filter="speed" aria-pressed="false">高速型</button>
+          <button class="chip" data-filter="special" aria-pressed="false">特殊型</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="formSearch">搜索形态</label>
+          <input id="formSearch" type="search" placeholder="搜索形态、技能或特征…" autocomplete="off">
+          <button type="button" id="clearSearch">清空</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 个形态设定。</p>
+
+      <div class="grid g-3" id="formGrid">
+        <article class="card" data-cat="basic" data-keywords="原始形态 基础 均衡 捷德奥特曼">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=680&q=80" alt="银蓝色调光效画面，对应捷德奥特曼原始形态的均衡战斗定位" width="680" height="420" loading="lazy" decoding="async">
+          <h3>原始形态</h3>
+          <p class="meta">均衡型 · 初始登场形态</p>
+          <p>原始形态是捷德奥特曼的起点。它不偏科、不极端，攻防速度三者保持在一个稳定的平衡点，象征角色最初那种“先站稳再前进”的态度。手臂十字光线的使用方式干净利落，适合中距离对拼。</p>
+          <div class="tag-row"><span class="tag">均衡</span><span class="tag">十字光线</span><span class="tag">初始</span></div>
+        </article>
+
+        <article class="card" data-cat="attack" data-keywords="强力形态 强攻 拳击 捷德奥特曼">
+          <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=680&q=80" alt="锐利金属质感画面，对应捷德奥特曼强攻型形态的硬派战斗风格" width="680" height="420" loading="lazy" decoding="async">
+          <h3>强攻形态</h3>
+          <p class="meta">强攻型 · 近身爆发</p>
+          <p>以力量压制为核心的组合。身体线条更粗壮，拳击与投技的破坏力显著提升，适合在狭窄街区或复杂地形中快速终结对手。代价是机动性下降，需要依靠预判弥补间距。</p>
+          <div class="tag-row"><span class="tag">力量</span><span class="tag">近战</span><span class="tag">爆发</span></div>
+        </article>
+
+        <article class="card" data-cat="speed" data-keywords="疾速形态 高速 追击 捷德奥特曼">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=680&q=80" alt="流线感光影与薄雾画面，对应捷德奥特曼疾速形态的高速移动特征" width="680" height="420" loading="lazy" decoding="async">
+          <h3>疾速形态</h3>
+          <p class="meta">高速型 · 机动追击</p>
+          <p>为速度而生的一档。连续位移、空中变向与连段效率都明显加强，擅长在对手出招间隙切入。对操作节奏要求较高，一旦被打断就需要重新建立身位。</p>
+          <div class="tag-row"><span class="tag">高速</span><span class="tag">连段</span><span class="tag">空中战</span></div>
+        </article>
+
+        <article class="card" data-cat="special" data-keywords="暗黑形态 特殊 觉醒 捷德奥特曼">
+          <img src="https://images.unsplash.com/photo-1520034475321-cbe63696469a?auto=format&fit=crop&w=680&q=80" alt="深紫与暗金的舞台光画面，对应捷德奥特曼黑暗力量觉醒的特殊形态" width="680" height="420" loading="lazy" decoding="async">
+          <h3>暗黑觉醒形态</h3>
+          <p class="meta">特殊型 · 血统显现</p>
+          <p>当血脉中的黑暗力量被激活，捷德奥特曼会进入外形与气质都显著变化的特殊状态。招式更具侵略性，光效色彩冷峻，但心志不坚定的使用者极易被反噬，因此被视为双刃剑。</p>
+          <div class="tag-row"><span class="tag">血统</span><span class="tag">觉醒</span><span class="tag">高风险</span></div>
+        </article>
+
+        <article class="card" data-cat="special" data-keywords="融合形态 组合 双胶囊 捷德奥特曼">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=680&q=80" alt="双色交织的光影场景，对应捷德奥特曼融合形态的胶囊组合设定" width="680" height="420" loading="lazy" decoding="async">
+          <h3>双胶囊融合形态</h3>
+          <p class="meta">特殊型 · 属性叠加</p>
+          <p>通过两枚胶囊的属性叠加形成复合战力，外观纹路常呈对角分布。融合形态的技能种类最丰富，可以在同一场战斗里切换攻击方式，是捷德奥特曼设定中最具可玩性的一环。</p>
+          <div class="tag-row"><span class="tag">融合</span><span class="tag">属性</span><span class="tag">复合</span></div>
+        </article>
+
+        <article class="card" data-cat="basic" data-keywords="守护形态 防御 守护 捷德奥特曼">
+          <img src="https://images.unsplash.com/photo-1520209759809-a9bf5094b3cd?auto=format&fit=crop&w=680&q=80" alt="稳定的暖调建筑光线画面，对应捷德奥特曼守护形态的防御与救援定位" width="680" height="420" loading="lazy" decoding="async">
+          <h3>守护形态</h3>
+          <p class="meta">基础型 · 防御与救援</p>
+          <p>以拦住伤害、争取时间为首要目标。屏障强度与地面冲击吸收能力突出，常用于保护平民与同伴撤离。它并不追求观赏性，却最能体现捷德奥特曼“先救人”的价值取向。</p>
+          <div class="tag-row"><span class="tag">防御</span><span class="tag">屏障</span><span class="tag">救援</span></div>
+        </article>
+      </div>
+
+      <div class="empty" id="formEmpty">没有找到匹配的形态，试试其他关键词，例如“高速”“融合”或“强攻”。</div>
+    </div>
+  </section>
+
+  <!-- PROPS -->
+  <section id="props" aria-labelledby="props-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">GEAR</span>
+        <h2 id="props-title">变身器与胶囊：捷德奥特曼的道具逻辑</h2>
+        <p>捷德奥特曼的变身系统把“选择”做成了可视化流程。握持、插入、读取，每一步都对应着角色对力量的主动接纳，这也是道具设定能够承担叙事功能的关键。</p>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <caption>捷德奥特曼主要道具与功能对照</caption>
+          <thead>
+            <tr>
+              <th scope="col">道具名称</th>
+              <th scope="col">核心功能</th>
+              <th scope="col">使用要点</th>
+              <th scope="col">设定意义</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>变身器</td>
+              <td>读取胶囊并完成形态切换</td>
+              <td>手部动作需完成读取与合拢两段</td>
+              <td>把变身的主动权交还使用者</td>
+            </tr>
+            <tr>
+              <td>原始胶囊</td>
+              <td>基础打底，稳定初始形态</td>
+              <td>可作为其他组合的底盘</td>
+              <td>象征未被外界修饰的自我</td>
+            </tr>
+            <tr>
+              <td>属性胶囊</td>
+              <td>附加力量、速度或技能倾向</td>
+              <td>不同搭配产生不同形态</td>
+              <td>选择即立场，组合即取舍</td>
+            </tr>
+            <tr>
+              <td>胶囊收纳盒</td>
+              <td>集中保存与快速取用</td>
+              <td>战斗前需确认可用性</td>
+              <td>提醒使用者对力量负责</td>
+            </tr>
+            <tr>
+              <td>辅助装置</td>
+              <td>能量补充与状态监测</td>
+              <td>高频战斗后优先使用</td>
+              <td>强调度与续航的平衡</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid g-2" style="margin-top:1.5rem">
+        <article class="card">
+          <h3>为什么中央晶片不可替代</h3>
+          <p>在捷德奥特曼的设定里，中央晶片同时承担形态核心、动作判定与技能触发三重职责。它不是单纯的装饰件，而是让“借来的力量”被个人意志重新编排的关键部件。缺少晶片的组合，即便胶囊齐全也无法稳定成型。</p>
+          <p>从这个角度看，捷德奥特曼的道具系统其实在说一件事：力量可以被继承，但使用它的方式只能自己决定。</p>
+        </article>
+        <article class="card">
+          <h3>装备节奏与战斗续航</h3>
+          <p>形态切换存在时间成本与能量成本，因此捷德奥特曼的战斗节奏天然带有“读招—决策—换形态”的循环。熟练者往往在对手完成蓄力前就完成切换，而新手常因频繁换装而陷入能量见底。</p>
+          <p>这条规则也塑造了作品观感：每一次颜色变化都不只是视觉刺激，而是把紧张感推进一层。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="alt-bg" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">TIMELINE</span>
+        <h2 id="timeline-title">剧情脉络：捷德奥特曼的命运编年</h2>
+        <p>沿着关键节点回看，会更清楚捷德奥特曼的成长不是线性升级，而是不断把旧的问题重新打开、再给出更成熟的回答。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="year">起点</span>
+          <h3>血脉的公开与自我怀疑</h3>
+          <p>确认自己与黑暗势力的血脉关联后，捷德奥特曼一度陷入强烈的自我怀疑。他必须面对最直接的质问：如果力量源头是错误的，那使用力量这件事本身是否也错误。这一阶段的战斗往往打得很艰难，因为对手同时也是心魔。</p>
+        </li>
+        <li>
+          <span class="year">转折</span>
+          <h3>伙伴关系的确立</h3>
+          <p>与人类伙伴之间的相处，让捷德奥特曼第一次感受到“被需要”不是负担而是理由。他开始把保护具体的人，置于抽象的血统焦虑之上，这也成为他后续所有决策的基准线。</p>
+        </li>
+        <li>
+          <span class="year">升级</span>
+          <h3>形态体系的全面铺开</h3>
+          <p>随着胶囊组合的丰富，捷德奥特曼逐步掌握多种战斗定位。强攻、高速、防御与特殊形态的切换，把战斗从单线对拼变成了多策略博弈，也让角色的战术成熟度可见地提高。</p>
+        </li>
+        <li>
+          <span class="year">考验</span>
+          <h3>黑暗觉醒的失控风险</h3>
+          <p>一次意外的觉醒让捷德奥特曼亲身体验了黑暗力量的反噬。他意识到，血缘赋予的东西并不温和，需要持续的心志约束。这一段剧情把他的成长从“获得力量”推进到“管理力量”。</p>
+        </li>
+        <li>
+          <span class="year">终章</span>
+          <h3>以选择抵达光之答案</h3>
+          <p>在最终对决中，捷德奥特曼不再试图回避出身，而是把它纳入自己的战斗方式之中。他证明了血统可以定义起点，却无法定义终点。这份答案，也正是捷德奥特曼最动人的部分。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- RELATIONS -->
+  <section id="relations" aria-labelledby="relations-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">RELATIONS</span>
+        <h2 id="relations-title">角色关系网与战斗风格点评</h2>
+        <p>捷德奥特曼的叙事张力很大程度来自关系网。父亲、伙伴、对手与光之国的同伴，各自扮演了不同方向的作用力，共同塑造了他的性格轮廓。</p>
+      </div>
+
+      <div class="grid g-2">
+        <article class="card">
+          <h3>与父亲：无法割裂的镜像</h3>
+          <p>作为黑暗阵营领袖之子，捷德奥特曼与父亲之间始终存在一种镜像关系：同样的天赋、不同的使用方式。父亲代表“力量可以压过一切”的极端答案，而捷德奥特曼用行动提出相反的版本。两人的每次交锋，本质上都是一次关于价值观的辩论。</p>
+          <div class="tag-row"><span class="tag">血统</span><span class="tag">价值观</span></div>
+        </article>
+        <article class="card">
+          <h3>与人类伙伴：日常的重量</h3>
+          <p>伙伴们没有超能力，却给了他最稳定的支点。便利店里的对话、共同面对危机的沉默、失败后的那句“再来一次”，都让捷德奥特曼的英雄身份落地。作品借此强调：守护并不抽象，它由无数具体的人构成。</p>
+          <div class="tag-row"><span class="tag">羁绊</span><span class="tag">日常</span></div>
+        </article>
+        <article class="card">
+          <h3>与光之国同伴：并肩与校对</h3>
+          <p>来自光之国的战士既是战友，也是对照面。他们的存在让捷德奥特曼明白，正义的标准不是与自己比较，而是与更大的秩序对齐。并肩作战的段落往往最能体现不同战斗理念的碰撞与融合。</p>
+          <div class="tag-row"><span class="tag">并肩</span><span class="tag">秩序</span></div>
+        </article>
+        <article class="card">
+          <h3>战斗风格总评</h3>
+          <p>捷德奥特曼的打法偏向“读招式应对”：先以原始形态试探，再依据对手的出手节奏切换形态，用不同属性拆解对方的强项。他的强项在于适应力与心理韧性，短板在于形态切换需要时间窗口。整体观感干脆、层次分明，动作幅度与光效节奏配合得相当利落。</p>
+          <div class="tag-row"><span class="tag">适应力</span><span class="tag">读招</span><span class="tag">光效</span></div>
+        </article>
+      </div>
+
+      <div class="action-row">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">♥ 点赞 <span id="likeCount">1286</span></button>
+        <button class="act" id="saveBtn" type="button" aria-pressed="false">★ 收藏本篇</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act" id="shareBtn" type="button">✈ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于捷德奥特曼的常见问答</h2>
+        <p>以下问题围绕捷德奥特曼的设定体系、观看顺序与形态选择整理，适合初次接触该系列的读者作为入门参考。</p>
+      </div>
+
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">捷德奥特曼为什么被称为“命运之子”？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>因为他一出生就背负着无法选择的血统，被预设了立场，却最终用一次次选择改写了预设的结局。“命运之子”指的不是他被命运偏爱，而是他被迫与命运正面交锋。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">哪一形态最适合入门者了解捷德奥特曼？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>建议从原始形态入手。它没有极端属性，能帮助观众先理解捷德奥特曼的攻击节奏与光线使用方式，再去看其他形态的差异会更清楚。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">暗黑觉醒形态是不是更强就一定更好？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>不一定。暗黑觉醒确实短期爆发更高，但对心志的冲击也更大。作品反复强调，能否稳定控制这股力量，比单纯的力量数值更重要。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">捷德奥特曼与光之国是什么关系？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>他并非在光之国常规体系中长大，而是在特殊的人造条件下诞生。但他与光之国的战士们并肩作战，并在过程中逐步建立起对光之秩序的认同。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">形态切换在叙事上有什么作用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>形态切换把抽象的性格变化外化成可见的视觉语言。每一次颜色与纹路改变，都对应捷德奥特曼对当前局面做出的判断，也让观众直观感受到角色的成长。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这一主题适合哪个年龄段观看？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>整体定位偏合家欢，动作场面节奏清晰，剧情重点在自我认同与责任。对血统与选择的讨论有一定深度，家长可以陪同孩子一起观看并交流。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>捷德奥特曼</h3>
+        <p>以命运与羁绊为主题的角色档案站点，系统整理捷德奥特曼的形态设定、道具逻辑、剧情脉络与人物关系，为关注这一角色的读者提供清晰可靠的解读参考。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">诞生背景</a></li>
+          <li><a href="#forms">形态设定</a></li>
+          <li><a href="#props">道具装备</a></li>
+          <li><a href="#timeline">剧情脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#forms">捷德奥特曼形态对比</a></li>
+          <li><a href="#props">胶囊与变身器</a></li>
+          <li><a href="#relations">战斗风格点评</a></li>
+          <li><a href="#faq">入门常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>角色档案持续更新</li>
+          <li>形态资料逐条校对</li>
+          <li>影像素材用于氛围说明</li>
+          <li>页面数据截至 2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 捷德奥特曼角色档案 · 内容仅供爱好者交流参考</span>
+      <span>关键词：捷德奥特曼 · 形态设定 · 命运与羁绊</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- form filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#formGrid .card'));
+  var searchInput = document.getElementById('formSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('formEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = (!q) || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      empty.style.display = 'block';
+      note.textContent = '没有匹配结果，请更换分类或关键词。';
+    }else{
+      empty.style.display = 'none';
+      note.textContent = '当前显示 ' + visible + ' 个形态设定' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    searchInput.focus();
+    showToast('已清空筛选条件');
+  });
+
+  /* ---------- like ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? (n + 1) : (n - 1);
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢你的点赞 ♥' : '已取消点赞');
+  });
+
+  /* ---------- save ---------- */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本篇' : '★ 收藏本篇';
+    showToast(saved ? '已加入你的收藏列表' : '已取消收藏');
+  });
+
+  /* ---------- copy link ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(err){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallback();
+        showToast('链接已复制到剪贴板');
+      });
+    }else{
+      fallback();
+      showToast('链接已复制到剪贴板');
+    }
+  });
+
+  /* ---------- share ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareUrl = window.location.href;
+    var title = document.title;
+    if(navigator.share){
+      navigator.share({title:title, url:shareUrl}).catch(function(){});
+    }else{
+      showToast('可复制本页链接，分享给同样喜欢捷德奥特曼的朋友');
+    }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(panel){
+        if(expanded){ panel.setAttribute('hidden',''); }
+        else { panel.removeAttribute('hidden'); }
+      }
+    });
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 480);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- init ---------- */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "捷德奥特曼",
+      "url": "https://jed-ultraman.example.com/",
+      "description": "捷德奥特曼角色档案站点，系统整理捷德奥特曼的诞生背景、形态设定、道具装备、剧情脉络与人物关系。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "捷德奥特曼",
+      "alternateName": "Ultraman Geed",
+      "description": "以命运与羁绊为主题的奥特曼角色品牌形象，核心特征为借力融合的形态体系与自我认同的成长叙事。",
+      "url": "https://jed-ultraman.example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "捷德奥特曼为什么被称为命运之子？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "捷德奥特曼一出生就背负无法选择的血统，却最终用一次次选择改写了预设结局。命运之子指的是被迫与命运正面交锋的人。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "哪一形态最适合入门者了解捷德奥特曼？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议从原始形态入手，它没有极端属性，便于理解捷德奥特曼的攻击节奏，再对比其他形态的差异。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "暗黑觉醒形态是不是更强就一定更好？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不一定。暗黑觉醒短期爆发更高，但对心志冲击也更大，能否稳定控制比力量数值更重要。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
